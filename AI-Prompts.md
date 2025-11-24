@@ -10,3 +10,4 @@ The following are AI prompts used to support understanding, design decisions, te
 - **“Give an example of how to log game events to CSV in Java in a way that’s easy to analyse later.”**
 - **“Help me outline documentation sections for architecture, design patterns, logging, and testing for a small Java game.”**
 - **“Suggest a clear way to present a demo video plan (5–8 minutes) showing gameplay, reporting, and event logging.”**
+- **“Give Css styling colors for jeopardy”**
