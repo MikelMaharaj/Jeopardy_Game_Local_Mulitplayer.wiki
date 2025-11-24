@@ -1,6 +1,5 @@
 # 🎮 Jeopardy Game Wiki
 
----
 
 ## 📚 Overview
 - [[Home]]
