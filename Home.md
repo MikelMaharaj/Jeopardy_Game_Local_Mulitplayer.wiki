@@ -7,9 +7,9 @@ This project comprises a Multi-Player Jeopardy Game application in Java, that su
 
 ### Team members:
 
-Mikel Maharaj
-Isabella Amoroso-Centeno 
-Jonathon Bruce
+* Mikel Maharaj
+* Isabella Amoroso-Centeno 
+* Jonathon Bruce
 
 
 ### Project scope:
