@@ -43,7 +43,8 @@ The system is split into three main layers:
 - **TxtReportWriter**  
   Generates a human-readable text report summarising scores and turn-by-turn events.
 
-## Class Diagram
+## Class Diagram 
+[CLick here to view png file](https://github.com/MikelMaharaj/Jeopardy_Game_Local_Mulitplayer/blob/master/ClassDiagram.png)
 
 ![Class Diagram](https://github.com/user-attachments/assets/8d7bd334-166c-481c-872e-90dc9011cca5)
 
