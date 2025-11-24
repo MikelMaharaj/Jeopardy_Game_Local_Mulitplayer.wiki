@@ -11,6 +11,7 @@ This project comprises a Multi-Player Jeopardy Game application in Java, that su
 * Isabella Amoroso-Centeno 
 * Jonathon Bruce
 
+---
 
 ### Project scope:
 
@@ -27,6 +28,8 @@ Case_ID | Player_ID | Activity | Timestamp | Category | Question_Value | Answer_
 9. Upon creating of the Jeopardy Game application, provided there is enough time remaining, a GUI will be used to present the application.
 10. Class diagram must accurately portray application created
 11. Test cases must be created after application has been completed to test the core functionality of the application
+
+---
 
 Timeline:
 1. Code development completed by: 
