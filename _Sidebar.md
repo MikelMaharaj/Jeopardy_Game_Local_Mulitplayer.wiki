@@ -13,6 +13,7 @@
 
 ## ✅ Quality
 - [[Testing & Quality]]
+- [[JavaDoc]]
 
 ## 📊 Data, Logging & Reports
 - [[Logging & Process Mining]]
