@@ -46,3 +46,4 @@ The system is split into three main layers:
 ## Class Diagram
 
 ![Class Diagram](https://github.com/user-attachments/assets/8d7bd334-166c-481c-872e-90dc9011cca5)
+
