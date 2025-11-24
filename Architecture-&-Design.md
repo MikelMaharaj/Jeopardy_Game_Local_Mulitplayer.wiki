@@ -56,5 +56,6 @@ The system is split into three main layers:
   Generates human-readable text report summarising scores and turn-by-turn events.
 
 ## Class Diagram
-[View the Class Diagram](ClassDiagram.png)
+
+![Class Diagram](https://github.com/user-attachments/assets/32bb1597-f9b2-455e-bf97-b8d8c36ef07d)
 
