@@ -1,15 +1,3 @@
-
-This covers the “how to set up / how to run” requirement.
-
----
-
-### 3.4 `Architecture-&-Design`
-
-**Goal:** architecture, layers, and **class diagram** – big marks here.
-
-Sections:
-
-```markdown
 # Architecture & Design
 
 ## High-Level Architecture
@@ -42,19 +30,19 @@ The system is split into three main layers:
 
 - **Player, Category, Clue**  
   Domain model:
-  - `Player` → id, name, score
-  - `Category` → name, list of clues
-  - `Clue` → value, question text, options A–D, correct answer, used flag
+  - `Player` → id, name, score  
+  - `Category` → name, list of clues  
+  - `Clue` → value, question text, options A–D, correct answer, used flag  
 
 - **BoardLoader & Implementations**  
-  Interface + strategies for loading from JSON, XML, CSV.
+  Interface + strategies for loading from JSON, XML, and CSV.
 
 - **EventLogger**  
   Writes process-mining CSV events to `game_event_log.csv`.
 
 - **TxtReportWriter**  
-  Generates human-readable text report summarising scores and turn-by-turn events.
+  Generates a human-readable text report summarising scores and turn-by-turn events.
 
 ## Class Diagram
 
-<img width="2051" height="1549" alt="3607ProjectClassDiagram drawio" src="https://github.com/user-attachments/assets/8d7bd334-166c-481c-872e-90dc9011cca5" />
+![Class Diagram](https://github.com/user-attachments/assets/8d7bd334-166c-481c-872e-90dc9011cca5)
