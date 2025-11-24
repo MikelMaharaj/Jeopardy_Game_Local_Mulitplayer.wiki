@@ -18,8 +18,5 @@
 - [[Logging & Process Mining]]
 - [[Demo Video & Reflection]]
 
-## ✅ Quality
-- [[Testing & Quality]]
-
 ## 💽 Other
 - [AI Prompts Used](AI-Prompts)
