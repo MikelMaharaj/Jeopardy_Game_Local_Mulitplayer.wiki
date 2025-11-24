@@ -29,7 +29,7 @@ We use JUnit 5, configured via Maven, to test:
 
 ```bash
 mvn test
-
+```
 
 ## Test Summary
 
@@ -62,15 +62,20 @@ GameService Test
 ### Test Results:
 
 Logging Test:
+----------
 <img width="852" height="129" alt="Screenshot_24" src="https://github.com/user-attachments/assets/ddea0482-0619-4e7b-a0ab-f6e0e58c426b" />
 
 Report Test:
+----------
 <img width="872" height="190" alt="Screenshot_25" src="https://github.com/user-attachments/assets/5fdd8530-a05a-4a0b-ac3a-d4da45fe456a" />
 
 Parsers Test:
+----------
 <img width="934" height="143" alt="parsertest" src="https://github.com/user-attachments/assets/56918284-db79-4a1a-8778-c2aa218d99b3" />
 
 
 Gameplay and Scoring Test:
+----------
 <img width="854" height="146" alt="gameplaytest" src="https://github.com/user-attachments/assets/e8084764-c805-42e3-ab07-cddfe6d28c70" />
+
 
