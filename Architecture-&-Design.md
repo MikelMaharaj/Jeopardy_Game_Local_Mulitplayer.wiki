@@ -57,6 +57,4 @@ The system is split into three main layers:
 
 ## Class Diagram
 
-
-<img width="2051" height="1549" alt="3607ProjectClassDiagram drawio" src="https://github.com/user-attachments/assets/7d414c26-088a-4993-8a6b-96f7b2bf5492" />
-
+<img width="2051" height="1549" alt="3607ProjectClassDiagram drawio" src="https://github.com/user-attachments/assets/8d7bd334-166c-481c-872e-90dc9011cca5" />
