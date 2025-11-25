@@ -18,11 +18,11 @@ The demo video (5–8 minutes) is designed to:
 ### Video Link
 
 > 🔗 **Demo Video:**  
-> *((https://youtu.be/TJXK8Hwady0))*  
+> *(https://youtu.be/TJXK8Hwady0)*  
 ---
 ### Reflection Video
 ### Video Link
 
 > 🔗 **Reflection Video:**  
-> *((INsert ink))*  
+> *(https://youtu.be/GbC0hgk6Uvg)*  
 
