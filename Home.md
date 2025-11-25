@@ -32,9 +32,9 @@ Case_ID | Player_ID | Activity | Timestamp | Category | Question_Value | Answer_
 ---
 
 Timeline:
-1. Code development completed by: 
+1. Code development completed by: 13th November
 Code completed with enough time remaining to implement a GUI.
-2. GUI completed by:
+2. GUI completed by: 16th November, 2025
 3. Application test cases completed by: 22nd November, 2025
 4. Documentation + class diagram completed by: 24th November, 2025
 
