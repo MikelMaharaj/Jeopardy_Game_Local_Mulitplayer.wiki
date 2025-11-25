@@ -11,7 +11,7 @@ The following are AI prompts used to support understanding, design decisions, te
 - **“Help me outline documentation sections for architecture, design patterns, logging, and testing for a small Java game.”**
 - **“Suggest a clear way to present a demo video plan (5–8 minutes) showing gameplay, reporting, and event logging.”**
 - **“Give Css styling colors for jeopardy”**
-
+_____________________________________________________________________________________________________________________________________________________
 - **"Can you explain the different relationship arrows in a class diagram and help me understand which to use and when?"**
 - **"Can you help me understand the different naming conventions depending on the relationship arrow used? I know some say things like manages or contains, but I do not quite understand which to use for which arrow."**
 - **"How can I differentiate between composition and aggregation?"**
